@@ -1,12 +1,12 @@
 # Frequently asked questions
 
-## Is LeXplume publicly available?
+## Is LeXplume available now?
 
-Not yet. LeXplume 1.0 is being prepared as a free, invite-only Beta for adults aged 18+. Public signup and payment are not enabled.
+Yes. You can [open the web app](https://lexplume.com/capture) and use its local features without an account. Early Access is free, and accounts are invite-only for independent learners aged 18+. You can [request an invitation](https://lexplume.com/#early-access).
 
 ## Does it work offline?
 
-After the Web app has loaded once, capture, your library, backup and review keep working offline. Network-dependent dictionary, AI, account and sync features need connectivity. Exact offline behavior can vary by browser and installed-app state.
+Once the web app is installed, you can capture words from text, open your library, and review offline. AI, sync, online dictionary lookup, and the first download of image-recognition files need a connection.
 
 ## Where is my vocabulary stored?
 
@@ -18,7 +18,7 @@ No. Invited accounts can keep a copy in the cloud for sync, but the app always w
 
 ## Do I need an AI key?
 
-No for the basic vocabulary and review workflow. For browser-direct AI, you provide a compatible key that is stored locally and excluded from export and sync. Invited accounts can use Cloud AI instead, which has a daily limit.
+No for the basic vocabulary and review workflow. For browser-direct AI, you provide a compatible key that is stored locally and excluded from export and sync. Cloud AI is enabled separately for authorized accounts and has a daily usage limit.
 
 ## Which languages can I study?
 

@@ -34,7 +34,7 @@ The learner selects the word and preserves its sentence. The unit of learning is
 
 ### 3. Understand
 
-Dictionary results work without AI. Optional AI can add an explanation based on the sentence, your field and your chosen explanation language. You can use your own key, which stays on your device, or, with an invited account, Cloud AI with a daily limit.
+Dictionary results work without AI. Optional AI can add an explanation based on the sentence, your field and your chosen explanation language. You can use your own key, which is stored on your device. Cloud AI is enabled separately for authorized accounts and has a daily usage limit.
 
 ### 4. Review
 

@@ -7,12 +7,13 @@
 <p align="center"><strong>Turn the words you come across into words you remember.</strong></p>
 
 <p align="center">
-  Found an unfamiliar word in a paper or article? Save it with its sentence.<br>
-  LeXplume explains it for your field and lets FSRS schedule the reviews. For English and French.
+  Save unfamiliar words with the sentences you find them in—from papers, articles, or everyday French.<br>
+  AI explains each word for your field, and FSRS brings them back right before they fade.
 </p>
 
 <p align="center">
-  <a href="https://lexplume.com"><strong>Open the web app</strong></a> ·
+  <a href="https://lexplume.com/capture"><strong>Open the web app</strong></a> ·
+  <a href="https://lexplume.com/">Website</a> ·
   <a href="https://lexplume.com/#early-access">Request Early Access</a> ·
   <a href="FAQ.md">FAQ</a> ·
   <a href="README.md">简体中文</a> ·
@@ -30,19 +31,19 @@
 
 <img src="assets/readme/en/steps.webp" alt="The real Capture, Understand and Review screens: saving alignment, a bioinformatics explanation, and a review card with rating buttons">
 
-1. **Capture: save it with its sentence.** Paste text, add a screenshot or take a photo, then tap the word you want. The sentence and source are saved with it, and IPA, part of speech and a definition fill in automatically.
-2. **Understand: learn what it means here.** Beyond the dictionary definition, AI uses your field and the original sentence to explain what the word means in your material. Ask a follow-up if it’s still unclear.
-3. **Review: see it again before you forget.** FSRS schedules each review: the better you remember a word, the longer the gap. Besides flashcards there are spelling, dictation and fill-in exercises.
+1. **Capture the word with its sentence.** Paste text, or pull words straight from a screenshot or photo. The original sentence and any source note you add are saved together.
+2. **See what it means in your field.** AI explains what the word means in this sentence and in your field. Explanations stay saved with the word, and you can ask follow-ups.
+3. **Practice it again before it fades.** FSRS adjusts the interval based on how well you recall each word. Review with flashcards, spelling, dictation, or fill-in-the-blank exercises.
 
-## Same word, different field, different meaning
+## One word, two fields, two meanings
 
-Set your field in Settings and domain explanations follow it. The same `alignment` is **sequence alignment** in bioinformatics and **model alignment** in machine learning. An explanation is saved once it is generated, so you can read it again offline.
+A dictionary gives you the common meanings. The sentence and the field tell you which one fits. In bioinformatics, `alignment` can mean **sequence alignment**. In machine learning, it can mean **model alignment**. Saved explanations are available offline.
 
 <img src="assets/readme/en/domain.webp" alt="Two domain explanations of alignment: sequence alignment for bioinformatics, model alignment for machine learning">
 
-## Keep learning around your own library
+## What you save shapes what you learn next
 
-- **Next words, picked from your library.** Based on your field, the words you’ve saved and the ones you keep forgetting, LeXplume suggests 5 words you don’t have yet, at a basic, intermediate or advanced level. Nothing is added until you tap Add.
+- **New words picked for your library.** Get up to five new suggestions based on your field, the words you’ve saved, and the ones you struggle to recall. Choose basic, intermediate, or advanced difficulty. Tap Add to keep a word.
 - **English and French, kept apart.** Turn on French in Settings and each language gets its own library and review queue; recommendations follow the language you’re studying. A review session covers one language, and turning French off only hides French words — it never deletes them.
 
 <img src="assets/readme/en/grow.webp" alt="Three phone screens: words picked from your library, the English library, and the French library with FR markers">
@@ -51,8 +52,8 @@ Set your field in Settings and domain explanations follow it. The same `alignmen
 
 | | |
 | --- | --- |
-| **Capture on a computer, review on your phone** | The web app works on computers and phones and can be installed to your home screen. Early Access accounts sync across devices. |
-| **Review offline** | Once installed, capture, your library and review work offline. AI, sync and the online dictionary need a connection. |
+| **Capture on a computer, review on your phone** | The web app works on computers and phones and can be installed to your home screen. Invited Early Access accounts can turn on sync across devices. |
+| **Review offline** | Once installed, you can capture words from text, open your library, and review offline. AI, sync and the online dictionary need a connection. |
 | **Stored on your device by default** | LeXplume is local-first: your library lives on your device, and you can export a JSON backup at any time. |
 | **Bring your own API key** | Your own AI key stays on this device and is never synced or exported. In browser-direct mode it is sent only to the AI provider you choose. |
 | **AI is optional** | Capture, your library and review all work without AI. |
@@ -61,15 +62,15 @@ Read the [privacy policy](https://lexplume.com/privacy) before you turn on AI fe
 
 ## Early Access
 
-Use it now — it’s free during Early Access. The local features work without an account; Early Access accounts add cloud sync and Cloud AI, which has a daily usage limit.
+Use it now. It’s free during Early Access. Local features work without an account. Invited accounts can turn on cloud sync. Cloud AI is enabled separately and has a daily usage limit.
 
 - Accounts are currently invite-only and open to adults (18+) learning on their own.
-- Request access by leaving your email at [lexplume.com](https://lexplume.com/#early-access). A request does not create an account.
+- Request access by leaving your email on the [website](https://lexplume.com/#early-access). Applying doesn’t create an account or trigger a confirmation email.
 - There are no paid plans yet. Pricing after Early Access has not been decided, so we don’t promise free forever.
 
 ## Where things stand
 
-- The web app at [lexplume.com](https://lexplume.com) (1.0.0) is ready to use and can be installed like an app.
+- The [web app](https://lexplume.com/capture) (1.0.0) is ready to use and can be installed.
 - The Android app is still in progress and not in the store yet. Public registration and payment are not open.
 - Known limitation: for French words, AI enrichment fills in part of speech, a French definition and a short Chinese meaning, but not IPA yet.
 - LeXplume is not currently promoted in, or supported for, mainland China.
