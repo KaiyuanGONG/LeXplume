@@ -4,8 +4,8 @@ This page describes direction, not a delivery promise or release calendar.
 
 ## Current focus
 
-- Finish the free, invite-only 18+ Beta safety and operations gates.
-- Preserve reliable local-first capture, JSON backup and FSRS review.
+- Finish the free, invite-only 18+ Early Access safety and operations checks.
+- Preserve reliable local-first capture, streaming domain explanations, JSON backup and FSRS review.
 - Validate Web/PWA/Android storage continuity, offline behavior and accessibility on real devices.
 - Complete privacy, account-deletion, support and generated-content reporting operations.
 - Release Android only after Trusted Web Activity association and Play testing pass.

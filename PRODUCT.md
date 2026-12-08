@@ -30,11 +30,11 @@ The learner meets a useful word or phrase while reading material with a real pur
 
 ### 2. Capture
 
-The learner selects the word and preserves its sentence. The unit of learning is therefore not an isolated spelling but a word-in-context.
+The learner pastes text or captures from an image, can preview a quick full-sentence translation when helpful, and selects the word to see instant meaning and IPA (for both English and French) while preserving its sentence. Saving keeps the word-in-context and lets the learner continue to the next sentence in one click.
 
 ### 3. Understand
 
-Dictionary results work without AI. Optional AI can add an explanation based on the sentence, your field and your chosen explanation language. You can use your own key, which stays on your device, or, with an invited account, Cloud AI with a daily limit.
+Dictionary results work without AI. Optional AI streams an explanation based on the sentence, your field and your chosen explanation language, with follow-up chat, and saves the generated explanation locally for offline reading. You can use your own key—stored on your device with a built-in connection test in Settings—or, with an invited account, Cloud AI with a daily limit.
 
 ### 4. Review
 

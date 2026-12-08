@@ -2,7 +2,7 @@
 
 ## Is LeXplume publicly available?
 
-Not yet. LeXplume 1.0 is being prepared as a free, invite-only Beta for adults aged 18+. Public signup and payment are not enabled.
+The local-first web app (`1.0.0`) at [https://lexplume.com](https://lexplume.com) is usable now without an account. Cloud sync and Cloud AI accounts are in a free, invite-only Early Access for adults aged 18+. Public signup and payment are not enabled.
 
 ## Does it work offline?
 
@@ -18,11 +18,11 @@ No. Invited accounts can keep a copy in the cloud for sync, but the app always w
 
 ## Do I need an AI key?
 
-No for the basic vocabulary and review workflow. For browser-direct AI, you provide a compatible key that is stored locally and excluded from export and sync. Invited accounts can use Cloud AI instead, which has a daily limit.
+No for the basic vocabulary and review workflow. For browser-direct AI, you provide a compatible key—verifiable with the built-in connection test in Settings—that stays on your device and is excluded from export and sync. Invited Early Access accounts can use Cloud AI instead (for streaming explanations, quick sentence translation preview, chat, enrichment and recommendations), which has a daily limit.
 
 ## Which languages can I study?
 
-English is the default study language. French can be enabled separately. The interface language, explanation language and language of the word being studied are independent settings.
+English is the default study language. French can be enabled separately with its own library, review queue and automatic meaning/IPA lookup. The interface language, explanation language and language of the word being studied are independent settings.
 
 ## Is there an Android app?
 
@@ -30,7 +30,7 @@ An Android Trusted Web Activity is being tested, but it is not a public Play rel
 
 ## Is LeXplume intended for children or schools?
 
-No. The current product and Beta are for adults aged 18+ learning on their own, and are not designed or marketed for children, schools or classroom administration.
+No. The current product and Early Access are for adults aged 18+ learning on their own, and are not designed or marketed for children, schools or classroom administration.
 
 ## How do I delete my account?
 
