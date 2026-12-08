@@ -19,7 +19,8 @@
 </p>
 
 <p align="center">
-  <a href="https://lexplume.com"><strong>Ouvrir l’application web</strong></a> ·
+  <a href="https://lexplume.com/capture"><strong>Ouvrir l’application web</strong></a> ·
+  <a href="https://lexplume.com/">Site officiel</a> ·
   <a href="https://lexplume.com/#early-access">Demander l’Early Access</a> ·
   <a href="PRODUCT.md">Logique produit</a> ·
   <a href="FAQ.md">FAQ</a> ·
@@ -86,9 +87,9 @@ FSRS ajuste chaque révision selon votre mémorisation : plus un mot est retenu,
 
 </details>
 
-## Un même mot, un autre domaine, un autre sens
+## Même mot, deux disciplines, deux sens
 
-Indiquez votre domaine dans les réglages et les explications s’y adaptent. Le même `alignment` désigne l’**alignement de séquences** en bio-informatique et l’**alignement des modèles** en apprentissage automatique. Une explication générée est conservée et reste consultable hors connexion.
+Le dictionnaire donne les sens courants. La phrase et le domaine permettent de savoir lequel convient. Le mot `alignment` peut désigner l’**alignement de séquences** en bio-informatique et l’**alignement des modèles** en apprentissage automatique. Les explications enregistrées sont consultables hors connexion.
 
 <img src="assets/readme/en/domain.webp" alt="Deux explications d’alignment : alignement de séquences en bio-informatique, alignement des modèles en apprentissage automatique">
 
@@ -114,7 +115,7 @@ Indiquez votre domaine dans les réglages et les explications s’y adaptent. Le
 <summary>IA cloud et clé API personnelle (BYOK)</summary>
 
 - **L’IA reste facultative** : capture, vocabulaire local, export JSON et révision FSRS fonctionnent sans IA.
-- **IA cloud (comptes Early Access)** : les comptes invités incluent l’IA cloud (traduction rapide de phrase, explications par domaine en continu, suivi de discussion, enrichissement et suggestions) avec une limite quotidienne.
+- **IA cloud (comptes Early Access)** : l’accès à l’IA cloud est activé séparément pour les comptes autorisés (traduction rapide de phrase, explications par domaine en continu, suivi de discussion, enrichissement et suggestions) et soumis à une limite quotidienne.
 - **Votre propre clé API (BYOK)** : renseignez une clé compatible dans les réglages et vérifiez-la avec le test de connexion intégré. Elle reste sur cet appareil, n’est ni synchronisée ni exportée, et n’est envoyée en connexion directe qu’au fournisseur IA choisi.
 
 </details>
@@ -123,7 +124,7 @@ Indiquez votre domaine dans les réglages et les explications s’y adaptent. Le
 <summary>Local-first et confidentialité</summary>
 
 - **Stockage par défaut sur votre appareil** : LeXplume est local-first ; votre vocabulaire et votre historique restent dans le stockage du navigateur, avec export et restauration JSON à tout moment.
-- **Révision hors connexion** : une fois chargée ou installée, l’application permet de capturer, consulter le vocabulaire et réviser hors connexion. L’IA, la synchronisation et le dictionnaire en ligne nécessitent le réseau.
+- **Révision hors connexion** : une fois l’application installée, vous pouvez relever des mots dans un texte, consulter votre vocabulaire et réviser hors connexion. L’IA, la synchronisation, le dictionnaire en ligne et le premier téléchargement des fichiers OCR nécessitent le réseau.
 - **Synchronisation cloud facultative** : les comptes Early Access peuvent refléter les données prises en charge entre ordinateur et téléphone ; données locales et compte cloud restent distincts.
 - **Données minimales** : consultez la [politique de confidentialité](https://lexplume.com/privacy) avant d’activer l’IA ; seul le contenu nécessaire à l’action demandée est transmis.
 
@@ -131,15 +132,15 @@ Indiquez votre domaine dans les réglages et les explications s’y adaptent. Le
 
 ## Early Access
 
-Utilisable dès maintenant, et gratuit pendant l’Early Access. Les fonctions locales marchent sans compte ; les comptes Early Access ajoutent la synchronisation et l’IA cloud, avec une limite d’utilisation quotidienne.
+LeXplume est utilisable dès maintenant et gratuit pendant l’Early Access. Les fonctions locales sont accessibles sans compte. Les comptes sur invitation peuvent activer la synchronisation. L’accès à l’IA cloud s’active séparément et est soumis à une limite quotidienne.
 
 - Les comptes sont pour l’instant sur invitation (invite-only) et réservés aux adultes (18+) qui apprennent à titre personnel.
-- Pour demander un accès, laissez votre e-mail sur [lexplume.com](https://lexplume.com/#early-access). Une demande ne crée pas de compte.
+- Pour demander un accès, laissez votre e-mail sur le [site officiel](https://lexplume.com/#early-access). Une demande ne crée pas de compte et ne déclenche pas d’e-mail de confirmation.
 - Il n’y a pas encore d’offre payante. Les tarifs après l’Early Access ne sont pas décidés ; la gratuité n’est donc pas garantie pour toujours.
 
 ## Où en est le projet
 
-- L’application web sur [lexplume.com](https://lexplume.com) (1.0.0) est utilisable dès maintenant et s’installe comme une application, avec aperçu rapide de traduction de phrase, explications par domaine en continu, sens et API instantanés à la sélection (anglais et français) et passage à la phrase suivante en un clic.
+- L’[application web](https://lexplume.com/capture) (1.0.0) est utilisable dès maintenant et s’installe comme une application, avec aperçu rapide de traduction de phrase, explications par domaine en continu, sens et API instantanés à la sélection (anglais et français) et passage à la phrase suivante en un clic.
 - L’application Android est en préparation et n’est pas encore sur le store. L’inscription publique et le paiement ne sont pas ouverts.
 - LeXplume n’est actuellement ni promu ni pris en charge en Chine continentale.
 - Voir [ROADMAP.md](ROADMAP.md) pour la suite et [RELEASE_NOTES.md](RELEASE_NOTES.md) pour les versions.

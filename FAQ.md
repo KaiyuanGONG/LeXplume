@@ -1,12 +1,12 @@
 # Frequently asked questions
 
-## Is LeXplume publicly available?
+## Is LeXplume available now?
 
-The local-first web app (`1.0.0`) at [https://lexplume.com](https://lexplume.com) is usable now without an account. Cloud sync and Cloud AI accounts are in a free, invite-only Early Access for adults aged 18+. Public signup and payment are not enabled.
+Yes. You can [open the web app](https://lexplume.com/capture) and use its local-first features (`1.0.0`) without an account. Early Access is free, and accounts are invite-only for independent learners aged 18+. You can [request an invitation](https://lexplume.com/#early-access). Public signup and payment are not enabled.
 
 ## Does it work offline?
 
-After the Web app has loaded once, capture, your library, backup and review keep working offline. Network-dependent dictionary, AI, account and sync features need connectivity. Exact offline behavior can vary by browser and installed-app state.
+Once the web app is installed, you can capture words from text, open your library, and review offline. AI, sync, online dictionary lookup, and the first download of image-recognition files need a connection.
 
 ## Where is my vocabulary stored?
 
@@ -18,7 +18,7 @@ No. Invited accounts can keep a copy in the cloud for sync, but the app always w
 
 ## Do I need an AI key?
 
-No for the basic vocabulary and review workflow. For browser-direct AI, you provide a compatible key—verifiable with the built-in connection test in Settings—that stays on your device and is excluded from export and sync. Invited Early Access accounts can use Cloud AI instead (for streaming explanations, quick sentence translation preview, chat, enrichment and recommendations), which has a daily limit.
+No for the basic vocabulary and review workflow. For browser-direct AI, you provide a compatible key—verifiable with the built-in connection test in Settings—that stays on your device and is excluded from export and sync. Cloud AI (supporting streaming explanations, quick sentence translation preview, chat, enrichment and recommendations) is enabled separately for authorized accounts and has a daily usage limit.
 
 ## Which languages can I study?
 

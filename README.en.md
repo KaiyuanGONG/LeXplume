@@ -19,7 +19,8 @@
 </p>
 
 <p align="center">
-  <a href="https://lexplume.com"><strong>Open the web app</strong></a> ·
+  <a href="https://lexplume.com/capture"><strong>Open the web app</strong></a> ·
+  <a href="https://lexplume.com/">Website</a> ·
   <a href="https://lexplume.com/#early-access">Request Early Access</a> ·
   <a href="PRODUCT.md">Product logic</a> ·
   <a href="FAQ.md">FAQ</a> ·
@@ -86,13 +87,13 @@ FSRS schedules each review around your memory curve: the better you remember a w
 
 </details>
 
-## Same word, different field, different meaning
+## One word, two fields, two meanings
 
 Set your field in Settings and domain explanations follow it. The same `alignment` is **sequence alignment** in bioinformatics and **model alignment** in machine learning. An explanation is saved once generated, so you can read it again offline.
 
 <img src="assets/readme/en/domain.webp" alt="Two domain explanations of alignment: sequence alignment for bioinformatics, model alignment for machine learning">
 
-## Keep learning around your own library
+## What you save shapes what you learn next
 
 - **Next words, picked from your library.** Based on your field, the words you’ve saved and the ones you keep forgetting, LeXplume suggests 5 words you don’t have yet, at a basic, intermediate or advanced level. Nothing is added until you tap Add.
 - **English and French, kept apart.** Turn on French in Settings and each language gets its own library, review queue and automatic meaning/IPA lookup; recommendations follow the language you’re studying. A review session covers one language, and turning French off only hides French words — it never deletes them.
@@ -114,7 +115,7 @@ Set your field in Settings and domain explanations follow it. The same `alignmen
 <summary>Cloud AI vs. BYOK</summary>
 
 - **AI is optional**: capture, your local library, JSON export and FSRS review all work without AI.
-- **Cloud AI (Early Access accounts)**: invited accounts include Cloud AI (quick sentence translation, streaming domain explanations, follow-up chat, word enrichment and recommendations) with a daily usage limit.
+- **Cloud AI (Early Access accounts)**: Cloud AI is enabled separately for authorized accounts (quick sentence translation, streaming domain explanations, follow-up chat, word enrichment and recommendations) and has a daily usage limit.
 - **Bring your own API key (BYOK)**: enter a compatible API key in Settings and verify it with the built-in connection test. Your key stays strictly on your device, is never synced or exported, and in browser-direct mode is sent only to the provider you choose.
 
 </details>
@@ -123,7 +124,7 @@ Set your field in Settings and domain explanations follow it. The same `alignmen
 <summary>Local-first & privacy boundaries</summary>
 
 - **Stored on your device by default**: LeXplume is local-first — your vocabulary and review state live in browser storage on your device, and you can export or restore a JSON backup at any time.
-- **Review offline**: once loaded or installed, capture, your library and review work offline. AI, cloud sync and online dictionary lookups need a connection.
+- **Review offline**: once installed, capture from text, your library and review work offline. AI, cloud sync, online dictionary lookups and the first download of image-recognition files need a connection.
 - **Optional cloud sync**: Early Access accounts can mirror supported records across computers and phones; local data and cloud accounts remain distinct choices.
 - **Minimum data sent**: read the [privacy policy](https://lexplume.com/privacy) before turning on AI features. AI receives only what the current action requires.
 
@@ -131,15 +132,15 @@ Set your field in Settings and domain explanations follow it. The same `alignmen
 
 ## Early Access
 
-Use it now — it’s free during Early Access. The local features work without an account; Early Access accounts add cloud sync and Cloud AI, which has a daily usage limit.
+Use it now. It’s free during Early Access. Local features work without an account. Invited accounts can turn on cloud sync. Cloud AI is enabled separately and has a daily usage limit.
 
 - Accounts are currently invite-only and open to adults (18+) learning on their own.
-- Request access by leaving your email at [lexplume.com](https://lexplume.com/#early-access). A request does not create an account.
+- Request access by leaving your email on the [website](https://lexplume.com/#early-access). Applying doesn’t create an account or trigger a confirmation email.
 - There are no paid plans yet. Pricing after Early Access has not been decided, so we don’t promise free forever.
 
 ## Where things stand
 
-- The web app at [lexplume.com](https://lexplume.com) (1.0.0) is ready to use and can be installed like an app, featuring quick full-sentence translation preview, streaming domain explanations, instant meaning and IPA on word selection (English and French), and one-click next-sentence capture.
+- The [web app](https://lexplume.com/capture) (1.0.0) is ready to use and can be installed like an app, featuring quick full-sentence translation preview, streaming domain explanations, instant meaning and IPA on word selection (English and French), and one-click next-sentence capture.
 - The Android app is still in progress and not in the store yet. Public registration and payment are not open.
 - LeXplume is not currently promoted in, or supported for, mainland China.
 - See [ROADMAP.md](ROADMAP.md) for what’s next and [RELEASE_NOTES.md](RELEASE_NOTES.md) for releases.
