@@ -30,12 +30,16 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/hero-dark.webp">
-    <img src="assets/readme/en/hero-light.webp" alt="Capture sur ordinateur : une phrase d’article avec alignment sélectionné. Révision sur téléphone : la carte retournée affiche le sens et la phrase d’origine.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/demo-dark.svg">
+    <img src="assets/readme/en/demo-light.svg" alt="Animation vectorielle du flux complet LeXplume : capturer un mot avec sa phrase et aperçu rapide, diffuser une explication adaptée au domaine et planifier la révision FSRS" width="100%">
   </picture>
 </div>
 
-<p align="center"><sub>Captures de l’interface réelle (en anglais) · données de démonstration</sub></p>
+<p align="center"><sub>Micro-animation vectorielle 60fps · thèmes clair et sombre</sub></p>
+
+**Phrase d’origine** · « Multiple sequence **alignment** reveals residues that are conserved across species. »<br>
+**Aperçu rapide et explication métier** · En bio-informatique, `alignment` désigne l’**alignement de séquences**.<br>
+**Rappel actif FSRS** · Fait revenir le mot avec sa phrase juste avant l’oubli via cartes, orthographe, dictée et phrases à compléter.
 
 ## Pourquoi LeXplume
 
@@ -45,47 +49,24 @@
 | **Les dictionnaires généraux ignorent votre spécialité** | Une explication IA diffusée en continu relie votre domaine à la phrase d’origine, avec possibilité de poser des questions de suivi ; une fois générée, elle reste accessible hors connexion. |
 | **Les listes génériques s’effacent vite** | FSRS planifie cartes, orthographe, dictée et phrases à compléter juste avant l’oubli, avec des suggestions issues de vos vocabulaires anglais et français distincts. |
 
-## Démonstration interactive en trois étapes
-
-### 1. Capturer : aperçu de phrase, sens et API immédiats
-
-Collez un texte anglais ou français, ajoutez une capture d’écran ou prenez une photo. Prévisualisez au besoin une traduction rapide de la phrase complète, touchez le mot voulu pour obtenir immédiatement son sens, sa catégorie grammaticale et sa transcription API (anglais et français), enregistrez avec sa phrase puis passez en un clic à la phrase suivante.
+## Interface réelle : capturer sur ordinateur, réviser sur téléphone
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/demo-capture-dark.gif">
-    <img src="assets/readme/en/demo-capture-light.gif" alt="Démonstration Capture : coller une phrase d’article, toucher alignment, enregistrer avec sa phrase et remplir sens et API" width="540">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/hero-dark.webp">
+    <img src="assets/readme/en/hero-light.webp" alt="Capture sur ordinateur : une phrase d’article avec alignment sélectionné. Révision sur téléphone : la carte retournée affiche le sens et la phrase d’origine.">
   </picture>
 </div>
 
-### 2. Comprendre : explication par domaine en streaming
+<p align="center"><sub>Captures de l’interface réelle (LeXplume 1.2.0, en anglais) · données de démonstration</sub></p>
 
-Au-delà de la définition du dictionnaire, l’IA diffuse en continu une explication adaptée à votre domaine et à la phrase d’origine pour préciser le sens du mot dans votre texte. Vous pouvez poser une question de suivi ; l’explication générée reste ensuite enregistrée localement.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/demo-understand-dark.gif">
-    <img src="assets/readme/en/demo-understand-light.gif" alt="Démonstration Compréhension : ouvrir alignment et générer une explication adaptée à la bio-informatique" width="540">
-  </picture>
-</div>
-
-### 3. Réviser : rappel actif avec FSRS
-
-FSRS ajuste chaque révision selon votre mémorisation : plus un mot est retenu, plus l’intervalle s’allonge. Alternez cartes, orthographe, dictée et phrases à compléter, puis évaluez pour passer directement à la carte suivante.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/demo-review-dark.gif">
-    <img src="assets/readme/en/demo-review-light.gif" alt="Démonstration Révision : retourner la carte pour voir le sens et la phrase, évaluer la mémorisation et passer à la suite" width="540">
-  </picture>
-</div>
-
-<details>
-<summary>Voir l’aperçu statique des trois étapes (Capturer · Comprendre · Réviser)</summary>
+## Trois étapes, de la rencontre à la mémorisation
 
 <img src="assets/readme/en/steps.webp" alt="Les écrans réels Capture, Compréhension et Révision : enregistrer alignment, une explication en bio-informatique et une carte de révision">
 
-</details>
+1. **Capturer : aperçu de phrase, sens et API immédiats.** Collez un texte anglais ou français, ajoutez une capture d’écran ou prenez une photo. Prévisualisez au besoin une traduction rapide de la phrase complète, sélectionnez un mot ou une expression pour afficher immédiatement sens, catégorie grammaticale et API (anglais et français), enregistrez avec sa phrase puis passez en un clic à la phrase suivante.
+2. **Comprendre : explication par domaine en streaming.** Au-delà de la définition du dictionnaire, l’IA diffuse en continu une explication adaptée à votre domaine et à la phrase d’origine. Vous pouvez poser une question de suivi ; l’explication générée reste ensuite enregistrée localement.
+3. **Réviser : rappel actif avec FSRS.** FSRS ajuste chaque révision selon votre mémorisation : plus un mot est retenu, plus l’intervalle s’allonge. Alternez cartes, orthographe, dictée et phrases à compléter, puis évaluez pour passer directement à la carte suivante.
 
 ## Même mot, deux disciplines, deux sens
 
@@ -140,7 +121,7 @@ LeXplume est utilisable dès maintenant et gratuit pendant l’Early Access. Les
 
 ## Où en est le projet
 
-- L’[application web](https://lexplume.com/capture) (1.0.0) est utilisable dès maintenant et s’installe comme une application, avec aperçu rapide de traduction de phrase, explications par domaine en continu, sens et API instantanés à la sélection (anglais et français) et passage à la phrase suivante en un clic.
+- L’[application web](https://lexplume.com/capture) (1.2.0) est utilisable dès maintenant et peut être installée comme une application, avec aperçu rapide de traduction de phrase, explications par domaine en continu, sens et API instantanés à la sélection (anglais et français) et passage à la phrase suivante en un clic.
 - L’application Android est en préparation et n’est pas encore sur le store. L’inscription publique et le paiement ne sont pas ouverts.
 - LeXplume n’est actuellement ni promu ni pris en charge en Chine continentale.
 - Voir [ROADMAP.md](ROADMAP.md) pour la suite et [RELEASE_NOTES.md](RELEASE_NOTES.md) pour les versions.

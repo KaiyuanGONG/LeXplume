@@ -30,12 +30,16 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/hero-dark.webp">
-    <img src="assets/readme/en/hero-light.webp" alt="Capture on a computer: a sentence from a paper with alignment selected. Review on a phone: the flipped card shows the meaning and the original sentence.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/demo-dark.svg">
+    <img src="assets/readme/en/demo-light.svg" alt="LeXplume full learning loop animation: capture a word from a paper sentence with quick preview, stream a bioinformatics explanation, and rate recall with FSRS" width="100%">
   </picture>
 </div>
 
-<p align="center"><sub>Real interface screenshots · demo data</sub></p>
+<p align="center"><sub>60fps vector micro-animation · light &amp; dark adaptive</sub></p>
+
+**Source sentence** · “Multiple sequence **alignment** reveals residues that are conserved across species.”<br>
+**Quick preview &amp; domain guide** · `alignment` in bioinformatics means **sequence alignment** — lining up DNA or protein sequences to infer homology.<br>
+**FSRS active recall** · Brings the word back with its original sentence right before it fades across flashcard, spelling, dictation and fill-in exercises.
 
 ## Why LeXplume
 
@@ -45,47 +49,24 @@
 | **Generic dictionary entries miss field-specific meaning** | Stream a domain-aware explanation tailored to your field and source sentence, ask follow-ups, and keep the saved explanation locally for offline reading. |
 | **Static word lists fade without real recall** | FSRS schedules flashcards, spelling, dictation and fill-in exercises right before you forget, paired with library-aware word recommendations across separate English and French vocabularies. |
 
-## Three-step interactive demo
-
-### 1. Capture: quick sentence preview, instant meaning and IPA
-
-Paste English or French text, add a screenshot or take a photo. Preview a full-sentence translation when needed, tap a word for instant meaning, part of speech and IPA (supported for both English and French), then save with its sentence and jump straight to the next sentence in one click.
+## Real interface: capture on desktop, review on phone
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/demo-capture-dark.gif">
-    <img src="assets/readme/en/demo-capture-light.gif" alt="Capture demo: paste a sentence from a paper, tap alignment, save it with its sentence and fill in IPA and meaning" width="540">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/hero-dark.webp">
+    <img src="assets/readme/en/hero-light.webp" alt="Capture on a computer: a sentence from a paper with alignment selected. Review on a phone: the flipped card shows the meaning and the original sentence.">
   </picture>
 </div>
 
-### 2. Understand: streaming domain explanation
+<p align="center"><sub>Real interface screenshots (LeXplume 1.2.0) · demo data</sub></p>
 
-Beyond dictionary definitions, AI streams an explanation anchored to your field and the original sentence so you see what the word means in your material. Ask follow-up questions anytime; once generated, the explanation stays saved locally.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/demo-understand-dark.gif">
-    <img src="assets/readme/en/demo-understand-light.gif" alt="Understand demo: open alignment and stream an explanation tailored to bioinformatics" width="540">
-  </picture>
-</div>
-
-### 3. Review: active recall with FSRS
-
-FSRS schedules each review around your memory curve: the better you remember a word, the longer the interval. Practice with flashcards, spelling, dictation and fill-in exercises, and move straight to the next card after rating.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/en/demo-review-dark.gif">
-    <img src="assets/readme/en/demo-review-light.gif" alt="Review demo: reveal a review card with meaning and sentence, rate recall and advance to the next card" width="540">
-  </picture>
-</div>
-
-<details>
-<summary>View static three-step overview (Capture · Understand · Review)</summary>
+## Three steps from encounter to recall
 
 <img src="assets/readme/en/steps.webp" alt="The real Capture, Understand and Review screens: saving alignment, a bioinformatics explanation, and a review card with rating buttons">
 
-</details>
+1. **Capture: quick sentence preview, instant meaning and IPA.** Paste English or French text, add a screenshot or take a photo. Preview a full-sentence translation when needed, select a word or multi-word phrase for instant meaning, part of speech and IPA (both English and French), then save with its sentence and continue to the next passage in one click.
+2. **Understand: streaming domain explanation.** Beyond dictionary definitions, AI streams an explanation anchored to your field and the original sentence so you see what the word means in your material. Ask follow-up questions anytime; once generated, the explanation stays saved locally.
+3. **Review: active recall with FSRS.** FSRS schedules each review around your memory curve: the better you remember a word, the longer the interval. Practice with flashcards, spelling, dictation and fill-in exercises, and move straight to the next card after rating.
 
 ## One word, two fields, two meanings
 
@@ -140,7 +121,7 @@ Use it now. It’s free during Early Access. Local features work without an acco
 
 ## Where things stand
 
-- The [web app](https://lexplume.com/capture) (1.0.0) is ready to use and can be installed like an app, featuring quick full-sentence translation preview, streaming domain explanations, instant meaning and IPA on word selection (English and French), and one-click next-sentence capture.
+- The [web app](https://lexplume.com/capture) (1.2.0) is ready to use and can be installed like an app, featuring quick full-sentence translation preview, streaming domain explanations, instant meaning and IPA on word selection (English and French), and one-click next-sentence capture.
 - The Android app is still in progress and not in the store yet. Public registration and payment are not open.
 - LeXplume is not currently promoted in, or supported for, mainland China.
 - See [ROADMAP.md](ROADMAP.md) for what’s next and [RELEASE_NOTES.md](RELEASE_NOTES.md) for releases.

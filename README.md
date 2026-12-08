@@ -30,12 +30,16 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh/hero-dark.webp">
-    <img src="assets/readme/zh/hero-light.webp" alt="电脑上的拾词页：粘贴论文句子、预览整句速译并点选 alignment；手机上的复习卡：翻开后显示释义和原句">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh/demo-dark.svg">
+    <img src="assets/readme/zh/demo-light.svg" alt="LeXplume 完整学习闭环微动画演示：从论文原句拾词与整句速译，到生物信息学领域流式讲解，再到 FSRS 间隔复习" width="100%">
   </picture>
 </div>
 
-<p align="center"><sub>真实界面截图 · 演示数据</sub></p>
+<p align="center"><sub>60fps 矢量微动画 · 明暗双主题自适应</sub></p>
+
+**论文原句** · “Multiple sequence **alignment** reveals residues that are conserved across species.”<br>
+**整句速译与领域讲解** · 多序列比对能够揭示跨物种保守的残基。`alignment` 在生物信息学中指**序列比对**。<br>
+**FSRS 间隔复习** · 带着原句在快忘时再次出现，支持闪卡、拼写、听写与填句四种练习。
 
 ## 为什么用 LeXplume
 
@@ -45,47 +49,24 @@
 | **通用词典只列义项，不讲专业语境** | 按你的专业领域和原句流式生成领域讲解，不懂可继续追问；生成后保存在本地，之后离线也能查看。 |
 | **背词书脱离材料，学完容易忘** | FSRS 在快忘时安排闪卡、拼写、听写和填句复习，并结合英语/法语双独立词库按需推荐下一批词。 |
 
-## 三步交互演示
-
-### 1. 拾词：原句速译，选词即得词义与音标
-
-粘贴一段英文或法文、上传截图或拍照；可先点「整句速译」对照语境，点选生词后即时补全词义、词性与音标（英语和法语均支持）。收下当前词后可一键继续下一句，不打断连续阅读。
+## 真实界面：电脑拾词，手机复习
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh/demo-capture-dark.gif">
-    <img src="assets/readme/zh/demo-capture-light.gif" alt="拾词动图演示：粘贴论文句子、预览整句速译、点选 alignment 后收下并补全音标与释义" width="540">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh/hero-dark.webp">
+    <img src="assets/readme/zh/hero-light.webp" alt="电脑上的拾词页：粘贴论文句子、预览整句速译并点选 alignment；手机上的复习卡：翻开后显示释义和原句">
   </picture>
 </div>
 
-### 2. 理解：按专业领域流式讲解
+<p align="center"><sub>真实界面截图（LeXplume 1.2.0）· 演示数据</sub></p>
 
-词典释义之外，AI 会结合你的专业领域和原句流式生成讲解，讲清楚这个词在你正在读的材料里指什么。还有疑问可以接着追问，讲解生成后会保存在本机词库中。
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh/demo-understand-dark.gif">
-    <img src="assets/readme/zh/demo-understand-light.gif" alt="理解动图演示：在单词详情页按生物信息学领域流式生成 alignment 讲解" width="540">
-  </picture>
-</div>
-
-### 3. 复习：FSRS 主动回忆
-
-FSRS 根据记忆曲线安排下次出现的时间：记得越牢，间隔越长。除了翻卡，还有拼写、听写和填句练习，评分后直接进入下一张。
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh/demo-review-dark.gif">
-    <img src="assets/readme/zh/demo-review-light.gif" alt="复习动图演示：翻开复习卡查看原句和释义，选择记忆评分后进入下一张" width="540">
-  </picture>
-</div>
-
-<details>
-<summary>查看静态三步对比图（拾词 · 理解 · 复习）</summary>
+## 三步，把一个生词变成你的词
 
 <img src="assets/readme/zh/steps.webp" alt="拾词、理解、复习三个步骤的真实界面：收下 alignment、按生物信息学生成讲解、在复习卡上评分">
 
-</details>
+1. **拾词：原句速译，选词即得词义与音标。** 粘贴一段英文或法文、上传截图或拍照；可先点「整句速译」对照语境，点选生词或连续长短语后即时补全词义、词性与音标（英语和法语均支持），收下后一键继续下一句。
+2. **理解：按专业领域流式讲解。** 词典释义之外，AI 结合你的专业领域和原句流式生成讲解，讲清楚这个词在你的材料里指什么。还有疑问可以接着追问，讲解生成后会保存在本机词库中。
+3. **复习：FSRS 主动回忆。** FSRS 根据记忆曲线安排下次出现的时间：记得越牢，间隔越长。除了翻卡，还有拼写、听写和填句练习，评分后直接进入下一张。
 
 ## 同一个词，换个学科就换了意思
 
@@ -140,7 +121,7 @@ FSRS 根据记忆曲线安排下次出现的时间：记得越牢，间隔越长
 
 ## 现在的状态
 
-- [网页版](https://lexplume.com/capture) 1.0.0 可以直接使用，也可以安装成应用；支持整句速译预览、流式领域讲解、英/法选词即时出词义与音标，以及拾词后一键继续下一句。
+- [网页版](https://lexplume.com/capture) 1.2.0 可以直接使用，也可以安装成应用；支持整句速译预览、流式领域讲解、英/法选词即时出词义与音标，以及拾词后一键继续下一句。
 - Android 版还在准备中，尚未上架。公开注册和付费尚未开放。
 - 目前不在中国大陆推广，也不提供针对中国大陆的支持。
 - 后续方向见 [ROADMAP.md](ROADMAP.md)，版本记录见 [RELEASE_NOTES.md](RELEASE_NOTES.md)。

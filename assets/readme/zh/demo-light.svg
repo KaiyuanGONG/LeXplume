@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="685" viewBox="0 0 1200 685" xml:lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">LeXplume 完整学习闭环演示</title>
+<desc id="desc">演示 LeXplume 从论文原句拾词与整句速译，到生物信息学领域流式讲解，再到 FSRS 间隔复习的完整流程。</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Noto Sans CJK SC", system-ui, sans-serif; }
+  .serif { font-family: "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif; }
+  .mono { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+  .live-ring { transform-box: fill-box; transform-origin: center; animation: pulse 2.6s cubic-bezier(.22,1,.36,1) infinite; }
+  .stream-dot { animation: blink 1.2s ease-in-out infinite; }
+  .sent-in { animation: sent-in 13.6s cubic-bezier(.22,1,.36,1) both infinite; }
+  .select-in { animation: select-in 13.6s cubic-bezier(.22,1,.36,1) both infinite; }
+  .gloss-in { animation: gloss-in 13.6s cubic-bezier(.22,1,.36,1) both infinite; }
+  .trans-in { animation: trans-in 13.6s cubic-bezier(.22,1,.36,1) both infinite; }
+  .saved-in { animation: saved-in 13.6s cubic-bezier(.22,1,.36,1) both infinite; }
+  .exp-1 { animation: exp-1 13.6s cubic-bezier(.22,1,.36,1) both infinite; }
+  .exp-2 { animation: exp-2 13.6s cubic-bezier(.22,1,.36,1) both infinite; }
+  .exp-3 { animation: exp-3 13.6s cubic-bezier(.22,1,.36,1) both infinite; }
+  .exp-chips { animation: exp-chips 13.6s cubic-bezier(.22,1,.36,1) both infinite; }
+  .good-on { animation: good-on 13.6s cubic-bezier(.22,1,.36,1) both infinite; }
+  .due-in { animation: due-in 13.6s cubic-bezier(.22,1,.36,1) both infinite; }
+
+  @keyframes pulse { 0% { opacity: .65; transform: scale(.85); } 100% { opacity: 0; transform: scale(2.25); } }
+  @keyframes blink { 0%, 100% { opacity: .95; } 50% { opacity: .28; } }
+  @keyframes sent-in { 0% { opacity: 0; transform: translateY(5px); } 7%, 96% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+  @keyframes select-in { 0%, 11% { opacity: 0; } 17%, 96% { opacity: 1; } 100% { opacity: 0; } }
+  @keyframes gloss-in { 0%, 15% { opacity: 0; transform: translateY(6px); } 22%, 96% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+  @keyframes trans-in { 0%, 25% { opacity: 0; transform: translateY(6px); } 33%, 96% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+  @keyframes saved-in { 0%, 37% { opacity: 0; transform: translateY(5px); } 44%, 96% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+  @keyframes exp-1 { 0%, 47% { opacity: 0; transform: translateY(5px); } 54%, 96% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+  @keyframes exp-2 { 0%, 53% { opacity: 0; transform: translateY(5px); } 60%, 96% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+  @keyframes exp-3 { 0%, 59% { opacity: 0; transform: translateY(5px); } 66%, 96% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+  @keyframes exp-chips { 0%, 65% { opacity: 0; transform: translateY(4px); } 72%, 96% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+  @keyframes good-on { 0%, 76% { opacity: 0; } 82%, 96% { opacity: 1; } 100% { opacity: 0; } }
+  @keyframes due-in { 0%, 80% { opacity: 0; transform: translateY(4px); } 86%, 96% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+    .live-ring { opacity: .25; }
+  }
+</style>
+<g transform="scale(1.25)">
+  <defs>
+    <linearGradient id="stage" x2="0.9" y2="1">
+      <stop stop-color="#F6F1E8"/>
+      <stop offset=".5" stop-color="#EFE9DD"/>
+      <stop offset="1" stop-color="#F4EFE6"/>
+    </linearGradient>
+    <radialGradient id="bloom" cx="46%" cy="46%" r="54%">
+      <stop stop-color="#B85D38" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#B85D38" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8C7F6B" opacity=".18"/>
+    </pattern>
+    <filter id="shadow" x="-.16" y="-.28" width="1.32" height="1.62" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#2B241C" flood-opacity=".16"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Paper / Night Stage -->
+  <rect x="1" y="1" width="958" height="546" rx="26" fill="url(#stage)" stroke="#DED6C8"/>
+  <rect x="2" y="2" width="956" height="544" rx="25" fill="url(#grid)"/>
+  <ellipse cx="452" cy="272" rx="442" ry="248" fill="url(#bloom)"/>
+
+  <!-- Elevated App Window -->
+  <rect x="34" y="34" width="892" height="480" rx="18" fill="#FCFBF8" stroke="#E2DACD" filter="url(#shadow)"/>
+  <path d="M35 52a17 17 0 0 1 17-17h856a17 17 0 0 1 17 17v40H35z" fill="#F3EEE5"/>
+  <path d="M35 92h890" stroke="#E2DACD"/>
+
+  <!-- Window controls + Semantic Fold mark -->
+  <circle cx="56" cy="64" r="4.5" fill="#E57368"/>
+  <circle cx="71" cy="64" r="4.5" fill="#E7B552"/>
+  <circle cx="86" cy="64" r="4.5" fill="#68B476"/>
+  <g transform="translate(108 50) scale(.28)">
+    <path d="M19 65C16 56 20 47 29 42L66 21C75 16 83 21 84 31C85 40 81 47 74 52L61 59C55 63 53 69 56 79C46 85 33 82 25 74C22 71 20 68 19 65ZM38 59C36 53 39 48 45 44L59 36C64 33 69 35 71 40C72 45 69 49 65 52L55 58C50 61 49 65 51 70C45 70 40 66 38 59Z" fill="#1D1B18" fill-rule="evenodd"/>
+  </g>
+  <text x="144" y="69" font-size="16" font-weight="650" fill="#1D1B18">LeXplume · 论文拾词工作台</text>
+
+  <!-- Live status badge -->
+  <circle cx="814" cy="64" r="6" fill="#A84E2C" class="live-ring"/>
+  <circle cx="814" cy="64" r="4" fill="#A84E2C"/>
+  <text x="826" y="69" font-size="13.5" font-weight="600" fill="#5B544A">本地优先</text>
+
+  <!-- ═══ LEFT PANEL: Capture + Quick Translate ═══ -->
+  <rect x="54" y="110" width="504" height="352" rx="14" fill="#F6F2EA" stroke="#E2DACD"/>
+  <text x="76" y="143" font-size="18" font-weight="700" fill="#1D1B18">原文拾词</text>
+  <rect x="460" y="124" width="78" height="26" rx="13" fill="#FCFBF8" stroke="#E2DACD"/>
+  <text x="499" y="141" font-size="12" font-weight="600" fill="#5B544A" text-anchor="middle">论文 · EN</text>
+  <path d="M76 164h460" stroke="#E2DACD"/>
+
+  <!-- Sentence in context (anchor-locked for cross-OS font resilience) -->
+  <g class="sent-in">
+    <text x="252" y="246" font-size="21.5" fill="#1D1B18" text-anchor="end" class="serif">Multiple sequence</text>
+    <text x="324" y="246" font-size="21.5" font-weight="600" fill="#1D1B18" text-anchor="middle" class="serif">alignment</text>
+    <text x="396" y="246" font-size="21.5" fill="#1D1B18" text-anchor="start" class="serif">reveals</text>
+    <text x="76" y="282" font-size="21.5" fill="#1D1B18" class="serif">residues that are conserved across species.</text>
+  </g>
+
+  <!-- Highlight sweep onto target word "alignment" -->
+  <g class="select-in">
+    <rect x="262" y="222" width="124" height="32" rx="8" fill="#1D1B18"/>
+    <text x="324" y="245" font-size="21.5" font-weight="600" fill="#FCFBF8" text-anchor="middle" class="serif">alignment</text>
+  </g>
+
+  <!-- Floating instant gloss pill above "alignment" -->
+  <g class="gloss-in">
+    <rect x="218" y="180" width="212" height="32" rx="9" fill="#FFF8F3" stroke="#C57554" stroke-width="1"/>
+    <path d="M318 212l6 7 6-7" fill="#FFF8F3" stroke="#C57554" stroke-width="1"/>
+    <path d="M319 212h10" stroke="#FFF8F3" stroke-width="2"/>
+    <text x="324" y="201" font-size="13" font-weight="600" fill="#933E1E" text-anchor="middle">
+      <tspan class="mono" font-size="12" opacity=".88">/əˈlaɪn.mənt/</tspan>
+      <tspan> · 比对；对齐</tspan>
+    </text>
+  </g>
+
+  <!-- Fast sentence translation preview bar -->
+  <g class="trans-in">
+    <rect x="76" y="308" width="460" height="72" rx="11" fill="#F1EBE0" stroke="#E2DACD"/>
+    <text x="92" y="331" font-size="12.5" font-weight="700" fill="#A84E2C">整句速译</text>
+    <rect x="152" y="317" width="68" height="20" rx="6" fill="#FCFBF8" stroke="#E2DACD"/>
+    <text x="186" y="331" font-size="11" font-weight="600" fill="#5B544A" text-anchor="middle">端侧 / AI</text>
+    <text x="92" y="361" font-size="15.5" font-weight="500" fill="#1D1B18">多序列比对能够揭示跨物种保守的残基。</text>
+  </g>
+
+  <!-- Saved receipt + one-click next sentence -->
+  <g class="saved-in">
+    <rect x="76" y="398" width="214" height="40" rx="10" fill="#EAF4EC" stroke="#89B896"/>
+    <path d="M92 418l4.5 4.5 9-9.5" fill="none" stroke="#256038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="114" y="423" font-size="14" font-weight="650" fill="#256038">已连同原句收下</text>
+
+    <rect x="306" y="398" width="128" height="40" rx="10" fill="#FCFBF8" stroke="#E2DACD"/>
+    <text x="370" y="423" font-size="14" font-weight="600" fill="#1D1B18" text-anchor="middle">下一句 →</text>
+  </g>
+
+  <!-- ═══ RIGHT TOP PANEL: Domain Streaming Explanation ═══ -->
+  <rect x="576" y="110" width="330" height="200" rx="14" fill="#F6F2EA" stroke="#E2DACD"/>
+  <text x="596" y="140" font-size="16" font-weight="700" fill="#1D1B18">领域讲解</text>
+  <rect x="672" y="122" width="82" height="24" rx="12" fill="#FBF1EB" stroke="#C87856" stroke-opacity=".5"/>
+  <text x="713" y="138" font-size="12" font-weight="650" fill="#A84E2C" text-anchor="middle">生物信息学</text>
+  <circle cx="830" cy="134" r="3.5" fill="#A84E2C" class="stream-dot"/>
+  <text x="840" y="138" font-size="11.5" font-weight="600" fill="#877E72">流式生成</text>
+  <path d="M596 158h290" stroke="#E2DACD"/>
+
+  <g class="exp-1">
+    <text x="596" y="186" font-size="15.5" font-weight="700" fill="#1D1B18">序列比对（Sequence alignment）</text>
+  </g>
+  <g class="exp-2">
+    <text x="596" y="213" font-size="14" fill="#5B544A">将多条 DNA 或蛋白序列逐位排齐，</text>
+  </g>
+  <g class="exp-3">
+    <text x="596" y="237" font-size="14" fill="#5B544A">用来识别同源关系与进化保守位点。</text>
+  </g>
+  <g class="exp-chips">
+    <rect x="596" y="260" width="182" height="28" rx="8" fill="#EFE8DC"/>
+    <text x="687" y="278" font-size="10.4" font-weight="600" fill="#4A433A" text-anchor="middle" class="mono">multiple sequence alignment</text>
+    <rect x="786" y="260" width="104" height="28" rx="8" fill="#EFE8DC"/>
+    <text x="838" y="278" font-size="10.4" font-weight="600" fill="#4A433A" text-anchor="middle" class="mono">alignment score</text>
+  </g>
+
+  <!-- ═══ RIGHT BOTTOM PANEL: FSRS Active Recall ═══ -->
+  <rect x="576" y="326" width="330" height="136" rx="14" fill="#F6F2EA" stroke="#E2DACD"/>
+  <text x="596" y="356" font-size="16" font-weight="700" fill="#1D1B18">FSRS 复习</text>
+  <g class="due-in">
+    <rect x="794" y="338" width="94" height="24" rx="12" fill="#E8F4EC" stroke="#387A4E" stroke-opacity=".6"/>
+    <text x="841" y="354" font-size="11.5" font-weight="650" fill="#215B34" text-anchor="middle">下次 · 6 天后</text>
+  </g>
+  <text x="596" y="384" font-size="13" fill="#5B544A">按原句语境回想释义并评分</text>
+
+  <!-- 4 FSRS rating buttons -->
+  <g transform="translate(596 402)">
+    <rect x="0" y="0" width="66" height="38" rx="9" fill="#FCFBF8" stroke="#DDD4C6"/>
+    <text x="33" y="24" font-size="13" font-weight="600" fill="#5B544A" text-anchor="middle">忘了</text>
+
+    <rect x="74" y="0" width="66" height="38" rx="9" fill="#FCFBF8" stroke="#DDD4C6"/>
+    <text x="107" y="24" font-size="13" font-weight="600" fill="#5B544A" text-anchor="middle">模糊</text>
+
+    <rect x="148" y="0" width="68" height="38" rx="9" fill="#FCFBF8" stroke="#DDD4C6"/>
+    <text x="182" y="24" font-size="13" font-weight="600" fill="#5B544A" text-anchor="middle">记得</text>
+    <g class="good-on">
+      <rect x="148" y="0" width="68" height="38" rx="9" fill="#E8F4EC" stroke="#387A4E" stroke-width="1.5"/>
+      <text x="182" y="24" font-size="13" font-weight="700" fill="#215B34" text-anchor="middle">✓ 记得</text>
+    </g>
+
+    <rect x="224" y="0" width="66" height="38" rx="9" fill="#FCFBF8" stroke="#DDD4C6"/>
+    <text x="257" y="24" font-size="13" font-weight="600" fill="#5B544A" text-anchor="middle">轻松</text>
+  </g>
+
+  <!-- Subtle bottom strip -->
+  <path d="M54 489h124M782 489h124" stroke="#E2DACD"/>
+  <text x="480" y="493" font-size="12.5" font-weight="500" fill="#877E72" text-anchor="middle">本地优先 IndexedDB · 离线可用 · EN / FR · 无需账号即可开始</text>
+</g>
+</svg>

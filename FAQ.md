@@ -2,7 +2,7 @@
 
 ## Is LeXplume available now?
 
-Yes. You can [open the web app](https://lexplume.com/capture) and use its local-first features (`1.0.0`) without an account. Early Access is free, and accounts are invite-only for independent learners aged 18+. You can [request an invitation](https://lexplume.com/#early-access). Public signup and payment are not enabled.
+Yes. You can [open the web app](https://lexplume.com/capture) and use its local-first features (`1.2.0`) without an account. Early Access is free, and accounts are invite-only for independent learners aged 18+. You can [request an invitation](https://lexplume.com/#early-access). Public signup and payment are not enabled.
 
 ## Does it work offline?
 

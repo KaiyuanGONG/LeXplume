@@ -1,10 +1,10 @@
 # Release notes
 
-## 2026-12-08 — Capture workbench v2, quick translation & streaming AI
+## 1.2.0 — 2026-12-08 — Capture workbench v2, quick translation & streaming AI
 
-- Added optional quick full-sentence translation preview on Capture, instant meaning and IPA on word selection (for both English and French), and one-click continuation to the next sentence or image.
+- Added optional quick full-sentence translation preview on Capture, instant meaning and IPA on word selection (for both English and French), continuous multi-word phrase selection (up to 12 words by tap, unlimited with Shift+click), and one-click continuation to the next sentence or image.
 - Upgraded Word Detail with streaming domain explanations, follow-up chat, depth toggle, and saved explanations for offline reading.
-- Added a built-in BYOK connection test in Settings and faster multi-protocol AI routing.
+- Added a built-in BYOK connection test in Settings, automatic PWA update reload, deduplicated enrichment on Capture, and sidebar brand link back to the homepage.
 
 ## 2026-12-04 — Website refresh
 
